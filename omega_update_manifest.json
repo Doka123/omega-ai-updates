@@ -1,7 +1,7 @@
 {
-  "version": "0.4.10",
-  "installer_url": "https://github.com/Doka123/omega-ai-updates/releases/download/v0.4.10/OmegaAI_Setup_v0.4.10.exe",
-  "sha256": "94dc0e0122550a525d46caba45175688ed6cfdd35c26d04b584ff53740e0e96a",
-  "size": 1495883758,
-  "signature": "WQsocxinqybZQkBee/ES+Z58JwxQcaKtUMOjTiUJ+EFBad+pT91my/LdclYRJB3zzr4TKI45SQQBzRz857gFAA=="
+  "version": "0.4.11",
+  "installer_url": "https://github.com/Doka123/omega-ai-updates/releases/download/v0.4.11/OmegaAI_Setup_v0.4.11.exe",
+  "sha256": "4da233f330afddb10e1f6d89f771187c56d5a2e2fe8bc475f38f2492af3edc7c",
+  "size": 186760343,
+  "signature": "c28r/YFW05RoD5jMIRHmaFF4pUgBcGHIkAwYse+1RLh83V7sFpsO4XqVStRzqmg9LOk3xRjOBZp5VlRMAjAnCg=="
 }
